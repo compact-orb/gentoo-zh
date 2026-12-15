@@ -2434,6 +2434,13 @@ github = "natesales/q"
 use_latest_tag = true
 prefix = "v"
 
+["net-im/64gram-bin"]
+source = "github"
+github = "TDesktop-x64/tdesktop"
+use_latest_release = true
+prefix = "v"
+github_account = "zakkaus"
+
 ["net-im/ayugram-desktop"]
 source = "github"
 github = "AyuGram/AyuGramDesktop"
@@ -2447,6 +2454,13 @@ url = "https://www.dingtalk.com/win/d/qd=linux_amd64"
 method = "GET"
 regex = 'com.alibabainc.dingtalk_(.*)_amd64.deb'
 github_account = "gouwazi"
+
+["net-im/linuxqq-wayland-fix"]
+source = "github"
+github = "SHORiN-KiWATA/linuxqq-wayland-fix"
+use_latest_release = true
+prefix = "v"
+github_account = "lhqdecimy"
 
 # live package only
 #["net-im/luoxu"]
@@ -2490,9 +2504,6 @@ source = "aur"
 aur = "wemeet-bin"
 strip_release = true
 github_account = "gouwazi"
-
-# live package only
-#["net-libs/jzmq"]
 
 ["net-mail/vandelay"]
 source = "github"
@@ -3390,6 +3401,14 @@ prefix = "v"
 exclude_regex = ".*alpha.*|.*beta.*|.*rc.*"
 github_account = ["zakkaus", "gouwazi"]
 
+["x11-terms/sumie"]
+source = "github"
+github = "Zakkaus/sumie"
+use_latest_release = true
+prefix = "v"
+github_account = "zakkaus"
+deps = "rust"
+
 ["x11-terms/termius"]
 source = "jq"
 url = "https://formulae.brew.sh/api/cask/termius.json"
@@ -3469,9 +3488,6 @@ github_account = ["hertz-hwang", "gouwazi"]
 
 # live package only
 #["x11-themes/ori-fcitx5"]
-
-# live package only
-#["x11-wm/chamferwm"]
 
 ["x11-wm/hypr"]
 source = "github"
