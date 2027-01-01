@@ -1,6 +1,24 @@
 # Copyright 1999-2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# The last release is from June 2025. Upstream dropped this VS Code based
+# editor and now develops a different program under the same name.
+# Open an issue if you want the new one packaged. Removal on 2027-01-30.
+app-editors/void-editor
+
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# Upstream is archived and will not fix a critical vulnerability in this
+# version: https://github.com/esengine/DeepSeek-Reasonix/security/advisories/GHSA-m46m-j2rc-6ff4
+# Removal on 2027-01-30.
+dev-util/reasonix-desktop-bin
+
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# Several stored XSS vulnerabilities, fixed in 3.9.2, which has no stable
+# release yet.
+# https://github.com/siyuan-note/siyuan/security/advisories
+<app-office/siyuan-bin-3.9.2
+
 # Zakk <zakk@gentoozh.org> (2026-08-12)
 # This legacy release is no longer updated. arm64 and loong users should use
 # app-office/wps-office365-edu, which supports offline use.
@@ -17,3 +35,33 @@ virtual/dist-kernel
 # Upstream replaced Windsurf with Devin and the old deb URLs are gone.
 # Removal on 2027-01-04.
 app-editors/windsurf
+
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# Any local user can run commands as root while cgproxy.service is active,
+# because cgproxyd accepts requests from everyone on its socket.
+# The last release is from 2022. Removal on 2027-01-30.
+net-proxy/cgproxy
+
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# Opening a crafted Markdown file can run code or leak local files, see
+# CVE-2023-2316 and CVE-2023-2317. This is the last free version, so it
+# stays in the tree. Unmask it only to open files you trust.
+=app-editors/typora-0.11.18
+
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# Duplicate of dev-libs/date in ::gentoo. Both install the same headers, so
+# they cannot be installed together. Use dev-libs/date instead.
+# Removal on 2027-01-30.
+dev-cpp/date
+
+# Zakk <zakk@gentoozh.org> (2026-12-31)
+# Only deepin-wine used it, which was removed in March 2026. Use
+# dev-libs/udis86[abi_x86_32] instead, which installs the same files.
+# Removal on 2027-01-30.
+app-emulation/deepin-udis86
+
+# Zakk <zakk@gentoozh.org> (2027-01-01)
+# Duplicate of dev-util/tea in ::gentoo. Both install /usr/bin/tea, so they
+# cannot be installed together. Use dev-util/tea instead.
+# Removal on 2027-01-31.
+dev-util/gitea-cli
